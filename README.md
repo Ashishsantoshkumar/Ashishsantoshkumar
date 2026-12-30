@@ -89,6 +89,13 @@ Alongside project and framework development, I practice **Data Structures & Algo
   <img src="https://img.shields.io/badge/Log4j2-4C1D95?style=for-the-badge&logo=apache&logoColor=white" height="30" alt="Log4j2" />
 </p>
 
+#### Backend & APIs
+<p align="center">
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" height="30" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white" height="30" alt="Spring Data JPA" />
+  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" height="30" alt="Hibernate" />
+  <img src="https://img.shields.io/badge/REST_APIs-5B21B6?style=for-the-badge" height="30" alt="REST APIs" />
+</p>
 #### Frontend & Web
 <p align="center">
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" height="30" alt="React" />
