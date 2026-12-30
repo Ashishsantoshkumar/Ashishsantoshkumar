@@ -118,6 +118,16 @@ Alongside project and framework development, I practice **Data Structures & Algo
 
 ## Featured Projects
 
+### Library Management System
+**Stack:** `Java` · `Spring Boot` · `Spring Data JPA (Hibernate)` · `MySQL` · `Bean Validation` · `Maven`
+
+A layered RESTful backend API for managing students, library cards, books, authors, and borrowing workflows backed by **MySQL** and **JPA/Hibernate** (`EntityManager`).
+
+- **Relational Data Modeling:** Models real-world entity relationships across **Students ↔ Library Cards** (`@OneToOne`), **Books ↔ Authors** (`@ManyToMany` via join table), and **Borrow Records** (`@ManyToOne` to students and books).
+- **Layered Architecture & DTOs:** Separates concerns across **Controller, Service, Repository, Entity, and DTO** layers to decouple persistence models from API request/response payloads.
+- **Persistence & Validation:** Uses **Hibernate/JPA `EntityManager`** queries, Bean Validation, and **Spring Boot Actuator** for application health and metrics.
+- **Centralized Error Handling:** Implements a `@RestControllerAdvice` global exception handler (`GloballyException`) for consistent API error responses across endpoints.
+
 ### Trivago Automation Framework
 **Stack:** `Java` · `Selenium WebDriver` · `TestNG` · `Apache POI` · `Log4j2` · `ExtentReports` · `Maven`
 
